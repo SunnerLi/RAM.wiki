@@ -1,4 +1,7 @@
 # RAM
+[![Packagist](https://img.shields.io/badge/Tensorflow-1.3.0-yellow.svg)]()
+[![Packagist](https://img.shields.io/badge/Tensorlayer-1.6.1-blue.svg)]()    
+
 
 Abstract
 ---
