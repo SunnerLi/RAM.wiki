@@ -13,7 +13,7 @@ I also provide the [link](https://arxiv.org/abs/1406.6247) to the original paper
 Module Structure
 ---
 
-<graph>    
+__graph__    
 
 Contritution
 ----
@@ -24,4 +24,4 @@ Contritution
 Reference
 ----
 
-<ref>
+__ref__    
