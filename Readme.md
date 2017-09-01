@@ -10,10 +10,18 @@ This is the re-implementation of the original paper - Recurrent Models of Visual
 [link2](https://github.com/jlindsey15/RAM)    
 I also provide the [link](https://arxiv.org/abs/1406.6247) to the original paper. 
     
+Module Structure
+---
 
+<graph>    
 
 Contritution
 ----
 1. First, the original project I refer cannot execute properly since some API can only support the version which are lower than 1.0.0. This project use more newer API to adapt the current version of Tensorflow.     
 2. Next, I use tensorlayer to simplify some common operations. In original project, the author just use native tensorflow to build the whole module. This change can make the whole program be more clear.    
 3. Last but not least, In the original paper, it shows that the baseline mechanism can reduce the influence of unstable variance. In my implementation, I use batch normalization layer to reach the same purpose. Luckily, the result is better over my exception.     
+
+Reference
+----
+
+<ref>
