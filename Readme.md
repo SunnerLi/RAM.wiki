@@ -24,4 +24,4 @@ Contritution
 Reference
 ----
 
-__ref__    
+[1] V.Mnih, N.Heess, A.Graves, andK.Kavukcuoglu, “Recurrent Models of Visual Attention,” _Arxiv_, 2014.
