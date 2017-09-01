@@ -9,3 +9,7 @@ This is the re-implementation of the original paper - Recurrent Models of Visual
 [original paper link](https://arxiv.org/abs/1406.6247)    
 [link1](https://github.com/zhongwen/RAM)     
 [link2](https://github.com/jlindsey15/RAM)    
+
+Contritution
+----
+First, the original project I refer cannot execute properly since some API can only support the version which are lower than 1.0.0. This project use more newer API to adapt the current version of Tensorflow.
