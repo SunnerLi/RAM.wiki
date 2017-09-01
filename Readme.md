@@ -8,7 +8,7 @@ Abstract
 This is the re-implementation of the original paper - Recurrent Models of Visual Attention. There're two previous implementation link:    
 [link1](https://github.com/zhongwen/RAM)     
 [link2](https://github.com/jlindsey15/RAM)    
-I also provide the [link](https://arxiv.org/abs/1406.6247) to the original paper. 
+I also provide the [link](https://arxiv.org/abs/1406.6247)[1] to the original paper. 
     
 Module Structure
 ---
@@ -24,4 +24,4 @@ Contritution
 Reference
 ----
 
-[1] V.Mnih, N.Heess, A.Graves, andK.Kavukcuoglu, “Recurrent Models of Visual Attention,” _Arxiv_, 2014.
+[1] V.Mnih, N.Heess, A.Graves, and K.Kavukcuoglu, “Recurrent Models of Visual Attention,” _Arxiv_, 2014.
