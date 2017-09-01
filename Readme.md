@@ -12,4 +12,5 @@ This is the re-implementation of the original paper - Recurrent Models of Visual
 
 Contritution
 ----
-First, the original project I refer cannot execute properly since some API can only support the version which are lower than 1.0.0. This project use more newer API to adapt the current version of Tensorflow.
+First, the original project I refer cannot execute properly since some API can only support the version which are lower than 1.0.0. This project use more newer API to adapt the current version of Tensorflow.     
+Next, I use tensorlayer to simplify some common operations. In original project, the author just use native tensorflow to build the whole module. This change can make the whole program be more clear.    
