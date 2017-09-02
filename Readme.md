@@ -13,7 +13,7 @@ I also provide the [link](https://arxiv.org/abs/1406.6247)[1] to the original pa
 Module Structure
 ---
 
-__graph__    
+![](https://github.com/SunnerLi/ram/blob/master/img/network.jpg) 
 
 Contritution
 ----
